@@ -1,1 +1,0 @@
-See [#39](https://github.com/deephacks/lmdbjni/issues/39)
