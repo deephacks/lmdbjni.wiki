@@ -1,3 +1,8 @@
+
+### Who's using LMDB for Java?
+
+See [#39](https://github.com/deephacks/lmdbjni/issues/39)
+
 ### Android studio
 
 1. Choose an emulator using armeabi-v7a ABI.
