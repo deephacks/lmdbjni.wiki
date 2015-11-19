@@ -16,4 +16,10 @@ $ cd lmdbjni && mvn clean install -P linux64
 5. Build the win64 jar from lmdbjni root dir ```mvn -P win64 install``` (failing tests can be skipped using ```-DskipTests```)
 
 
+### Android
+
+1. Download and install [Android NDK](https://developer.android.com/tools/sdk/ndk/index.html).
+2. export NDK environment variable to where it was installed.
+3. Build the android jar from lmdbjni root dir ```mvn -P android install```
+
 
