@@ -15,6 +15,7 @@ $ cd lmdbjni && mvn clean install -P linux64
 4. Check that ```vcbuild``` exist by typing ```vcbuild```
 5. Build the win64 jar from lmdbjni root dir ```mvn -P win64 install``` (failing tests can be skipped using ```-DskipTests```)
 
+Verified to work on Windows 7 Home Premium SP1 on VirtualBox 4.3.18.
 
 ### Android
 
