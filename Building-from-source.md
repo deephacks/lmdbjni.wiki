@@ -22,5 +22,6 @@ Verified to work on Windows 7 Home Premium SP1 on VirtualBox 4.3.18.
 1. Download and install [Android NDK](https://developer.android.com/tools/sdk/ndk/index.html).
 2. export NDK environment variable to where it was installed.
 3. Build the android jar from lmdbjni root dir ```mvn -P android install```
+4. Optionally modify [agcc](https://github.com/deephacks/lmdbjni/blob/master/lmdbjni/src/main/native-package/agcc) to platform of choice.
 
 
