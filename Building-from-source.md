@@ -1,8 +1,8 @@
-### Debian
+### Debian and variants (e.g., ubuntu)
 
 ```bash 
-$ sudo apt-get install build-essential automake1.10 libtool
 $ sudo apt-get update
+$ sudo apt-get install build-essential automake1.10 libtool
 $ git clone https://github.com/deephacks/lmdbjni
 $ cd lmdbjni && mvn clean install -P linux64
 ```
